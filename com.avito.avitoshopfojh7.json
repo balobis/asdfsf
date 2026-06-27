@@ -1,0 +1,11 @@
+{
+  "start_redirect": false,
+  "qureka_url": "https://808.mark.qureka.com/intro/question",
+  "qureka_back_url": "https://808.mark.qureka.com/intro/question",
+  "ads": "adx",
+  "ads_interval": "2",
+  "adx_interstitial": "R-M-19510524-3",
+  "adx_banner": "R-M-19510524-1",
+  "adx_native": "R-M-19510524-2",
+  "adx_appopen": "R-M-19510524-4"
+}
