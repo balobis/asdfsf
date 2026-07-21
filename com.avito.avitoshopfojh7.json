@@ -1,9 +1,9 @@
 {
-  "start_redirect": false,
+  "start_redirect": true,
   "qureka_url": "https://quiz.mozgoplay.com/intro/question/1",
   "qureka_back_url": "https://quiz.mozgoplay.com/intro/question/1",
-  "ads": "qureka",
-  "ads_interval": "1",
+  "ads": "adx",
+  "ads_interval": "3",
   "adx_interstitial": "R-M-19541463-2",
   "adx_banner": "R-M-19541463-1",
   "adx_native": "R-M-19541463-3",
